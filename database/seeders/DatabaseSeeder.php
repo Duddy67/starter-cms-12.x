@@ -88,6 +88,18 @@ class DatabaseSeeder extends Seeder
 
         $email->setViewFiles();
 
+        $email = Email::create([
+          'code' => 'subscriber-verify',
+          'subject' => 'Confirm your subscription',
+          'body_html' => '<p>Hello,<br /><br />'.
+          'Thank you for subscribing to our newsletter!<br />Please click the link below to confirm your email address:<br />'.
+          '<a href="{{ route(\'subscribe.confirm\', $data-&gt;hash) }}"> Confirm Subscription </a></p>'.
+          '<p>If you do not visualize the link above, please copy the following address in your browser:<br />{{ route(\'subscribe.confirm\', $data-&gt;hash) }}</p>',
+          'plain_text' => 0,
+        ]);
+
+        $email->setViewFiles();
+
 	// First create the default permissions. 
 	
 	$permissions = Permission::getPermissionNameList();

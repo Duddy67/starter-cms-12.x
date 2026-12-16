@@ -12,6 +12,8 @@ return [
         'accueil' => 'home',
         'bienvenudo' => 'home',
         'contact' => 'contact',
+        'newsletter' => 'newsletter',
+        'unsubscribe' => 'unsubscribe',
     ],
     'segments' => [
         'Post' => [

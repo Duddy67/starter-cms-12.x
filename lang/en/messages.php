@@ -83,6 +83,10 @@ return [
         'test_email_sending' => 'A test email is about to be sent to :email.',
         'test_email_sending_ok' => 'The email has been successfully sent.',
         'test_email_sending_error' => 'The email could not be sent. Please check the logs and the email settings then try again.',
+        'subscribe_success' => 'You have successfully subscribed. Please check your email box (or spam folder) to confirm your email address.',
+        'email_verification_success' => 'You have successfully verified your email.',
+        'unsubscribe_success' => 'You have successfully unsubscribed.',
+        'email_not_found' => 'Email not found.',
     ],
     'document' => [
         'create_success' => 'Document successfully created.',

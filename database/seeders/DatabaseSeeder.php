@@ -142,6 +142,34 @@ class DatabaseSeeder extends Seeder
 
         $email->setViewFiles('fr');
 
+        $email = Email::create([
+          'code' => 'subscriber-verify',
+          'updated_by' => 1,
+          'plain_text' => 0,
+        ]);
+
+        $translation = $email->getOrCreateTranslation('en');
+        $translation->subject = 'Confirm your subscription';
+        $translation->body_html = '<p>Hello,<br /><br />'.
+          'Thank you for subscribing to our newsletter!<br />Please click the link below to confirm your email address:<br />'.
+          '<a href="{{ route(\'subscribe.confirm\', $data->hash) }}"> Confirm Subscription </a></p>'.
+          '<p>If you do not visualize the link above, please copy the following address in your browser:<br />{{ route(\'subscribe.confirm\', $data->hash) }}</p>'.
+          '<p>Best regard,<br />The Starter CMS team.</p>';
+        $translation->save();
+
+        $email->setViewFiles('en');
+
+        $translation = $email->getOrCreateTranslation('fr');
+        $translation->subject = 'Confirmer votre inscription';
+        $translation->body_html = '<p>Bonjour,<br /><br />'.
+          'Merci pour votre inscription à notre newsletter!<br />Veuillez cliquer sur le lien en dessous pour confirmer votre adresse email:<br />'.
+          '<a href="{{ route(\'subscribe.confirm\', $data->hash) }}"> Confirmer inscription </a></p>'.
+          '<p>Si vous ne visualisez pas le lien au dessus, veuillez copier l\'adresse suivante dans la barre d\'adresse de votre navigateur:<br />{{ route(\'subscribe.confirm\', $data->hash) }}</p>'.
+          '<p>Cordialement, <br />L\'équipe de Starter CMS.</p>';
+        $translation->save();
+
+        $email->setViewFiles('fr');
+
 	// First create the default permissions. 
 	
 	$permissions = Permission::getPermissionNameList();

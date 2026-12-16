@@ -225,6 +225,7 @@ return [
         'copy_url' => 'Copier l\'URL',
         'url_copied_into_clipboard' => 'URL copié dans le presse-papier',
         'close' => 'Fermer',
+        'your_email' => 'Votre email',
     ],
     'filter' => [
 	'search' => 'Recherche',

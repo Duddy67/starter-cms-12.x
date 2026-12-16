@@ -15,6 +15,7 @@ use App\Http\Controllers\SiteController;
 use App\Http\Controllers\TokenController;
 use App\Http\Controllers\SearchController;
 use App\Http\Controllers\ContactController;
+use App\Http\Controllers\SubscribeController;
 use App\Models\Cms\Setting;
 
 /*
@@ -74,6 +75,11 @@ Route::prefix('{locale}')
     Route::post('/contact', [ContactController::class, 'store'])->name('contact.store');
     Route::get('/{pages?}', [SiteController::class, 'index'])->where('page', '^(?!admin).*$')->name('site.index');
     Route::get('/{pages}/{id}/{slug}', [SiteController::class, 'show'])->name('site.show');
+
+    // Newsletter
+    Route::post('/subscribe', [SubscribeController::class, 'post'])->name('subscribe');
+    Route::get('/subscribe/{hash}', [SubscribeController::class, 'verify'])->name('subscribe.confirm');
+    Route::post('/unsubscribe', [SubscribeController::class, 'unsubscribe'])->name('unsubscribe');
 });
 
 /***** BACK OFFICE *****/

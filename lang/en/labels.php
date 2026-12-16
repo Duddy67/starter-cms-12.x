@@ -224,6 +224,7 @@ return [
         'copy_url' => 'Copy URL',
         'url_copied_into_clipboard' => 'URL copied into clipboard',
         'close' => 'Close',
+        'your_email' => 'Your email',
     ],
     'filter' => [
 	'search' => 'Search',

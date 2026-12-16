@@ -70,7 +70,7 @@ class EmailController extends Controller
 	$query = $request->query();
         $locale = config('app.locale');
 
-        return view('admin.cms.email.form', compact('fields', 'actions', 'query'));
+        return view('admin.cms.email.form', compact('fields', 'actions', 'locale', 'query'));
     }
 
     /**

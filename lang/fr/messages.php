@@ -83,6 +83,10 @@ return [
         'test_email_sending' => 'Un email de test est sur le point d\'être envoyé à :email.',
         'test_email_sending_ok' => 'L\'email a été envoyé avec succès',
         'test_email_sending_error' => 'L\'email n\'a pas pu être envoyé. Veuillez vérifier les logs et les paramètres d\'email puis essayer à nouveau.',
+        'subscribe_success' => 'Merci pour votre inscription à la newsletter. Veuillez vérifier votre boîte mail (ou vos spam) pour confirmer votre adresse email.',
+        'email_verification_success' => 'Email vérifié avec succès. Bienvenue dans la newsletter.',
+        'unsubscribe_success' => 'Vous êtes à présent désinscrit(e) de la newsletter.',
+        'email_not_found' => 'Email non trouvé.',
     ],
     'document' => [
         'create_success' => 'Document créé avec succès.',

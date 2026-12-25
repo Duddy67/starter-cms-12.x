@@ -1,0 +1,414 @@
+body {
+    font-family: 'Work Sans', serif;
+    font-weight: 300;
+}
+
+p {
+    font-size: 1.1rem;
+    line-height: 1.3rem;
+}
+
+a {
+    text-decoration: none;
+}
+
+h2, h3, h4 {
+    color: #37423b;
+}
+
+#hero {
+    background-image: url('../../rimbaud-html/images/rimbaud-hero.jpeg');
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    padding-top: 0;
+    padding-bottom: 0;
+}
+
+.hero-title {
+    font-family: 'The Nautigal', serif;
+}
+
+.hero-half {
+    height: 50vh;
+}
+
+.navbar {
+    padding-top: 0 !important;
+    padding-bottom: 0 !important;
+    font-size: 1.2rem;
+}
+
+.bg-dark {
+    background-color: #1a1c1e !important;
+}
+
+.card-bg {
+    background-color: #3b454e !important;
+}
+
+.navbar-brand {
+    padding-top: 0 !important;
+    padding-bottom: 0 !important;
+    font-size: 70px !important;
+    font-family: 'The Nautigal', serif !important;
+}
+
+.html {
+    font-family: 'Albert Sans', serif !important;
+    color: rgb(255, 208, 56);
+
+}
+
+.nautigal {
+    font-family: 'The Nautigal', serif;
+    font-size: 120px;
+    line-height: 80px;
+}
+
+.nautigal-card {
+    font-family: 'The Nautigal', serif;
+    font-size: 60px;
+}
+
+.nautigal-quote {
+    font-family: 'The Nautigal', serif;
+    font-size: 50px;
+    line-height: 50px;
+}
+
+.quote {
+    font-family: 'Alex Brush', serif;
+    font-size: 2.2rem;
+    line-height: 2.2rem;
+}
+
+hr {
+    margin-top: 1rem;
+    margin-bottom: 1rem;
+    border: 0;
+    border-top: 1px solid rgba(0, 0, 0, 0.1);
+}
+
+.section-title {
+    padding-bottom: 40px;
+}
+.section-title h2 {
+    font-size: 14px;
+    font-weight: 500;
+    padding: 0;
+    line-height: 1px;
+    margin: 0 0 5px 0;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    color: #aaaaaa;
+}
+.section-title h2::after {
+    content: "";
+    width: 120px;
+    height: 1px;
+    display: inline-block;
+    background: #37423b;
+    margin: 4px 10px;
+}
+.section-title p {
+    margin: 0;
+    margin: 0;
+    font-size: 36px;
+    font-weight: 300;
+    color: #37423b;
+}
+
+.section-content p {
+    /*background: #37423b;*/
+}
+
+.section-poemes p {
+    /*background: #37423b;*/
+    /*margin-left: 100px;*/
+}
+
+.image-thumbnail {
+    padding: 0.25rem;
+    background-color: #fff;
+    border: 1px solid #dee2e6;
+    border-radius: 0.25rem;
+    max-width: 100%;
+}
+
+.hero-lead {
+    font-weight: 300;
+}
+
+.footer {
+    background-color: #1a1c1e;*/
+}
+
+.icon-box {
+    align-items: center;
+    padding: 20px;
+    transition: 0.3s;
+    border: 1px solid #d7d7d7;
+}
+
+.icon-box h3 a {
+    color: #37423b;
+    text-decoration: none; 
+    font-size: 1.9rem !important;
+    font-family: 'Alex Brush', serif !important;
+}
+
+.icon-box a:hover {
+    color: #979797;
+}
+
+.modal-dialog {
+   position:fixed;
+   top:auto;
+   right:auto;
+   left:auto;
+   bottom:0;
+   margin-left: 1rem;
+}
+
+/* Dropdown menus are shown when the parent menu link is hovered. */
+.dropdown:hover > .dropdown-menu {
+    display: block;
+    margin-top: 0;
+}
+
+.autocomplete-list {
+    border: 0.1rem solid #ced4da;
+    display: none;
+    border-radius: 5px;
+}
+
+.autocomplete-list div {
+    color: #212529;
+    font-weight: 400;
+    padding: 5px;
+}
+
+.autocomplete-list div:hover {
+    background-color: #f8f9fa;
+    cursor: pointer;
+}
+
+.autocomplete-list .highlight {
+    color: #52baff;
+    font-weight: 500;
+}
+
+/* -- Breakpoints -- */
+
+@media (min-width: 0px) {
+    #hero {
+	background-size: cover;
+	background-position: center 95%;
+    }
+    .hero-title {
+      font-size: 2.8rem;
+      line-height: 3rem;
+      margin-top: 4.8rem;
+    }
+    .hero-lead p {
+        font-size: 1.1rem;
+        margin-top: 0;
+    }
+    .navbar-brand {
+        font-size: 3.1rem !important;
+    }
+    .html {
+        font-size: 1.5rem;
+    }
+    .hero-full {
+	height: 100vh;
+    }
+    .quote {
+	font-size: 1.8rem;
+    }
+    .section-title p {
+	font-size: 1.6rem;
+    }
+    :root {
+        font-size: 14px;
+    }
+}
+
+/* The screen size is 322px wide or more. Small - xs */
+@media (min-width: 322px) {
+    .hero-title {
+      font-size: 3.4rem;
+      line-height: 5rem;
+      margin-top: 2.5rem;
+    }
+    .hero-lead p {
+        font-size: 1.2rem;
+        margin-top: 0;
+    }
+    :root {
+        font-size: 16px;
+    }
+}
+
+/* The screen size is 576px wide or more. Small - sm */
+@media (min-width: 576px) {
+    #hero {
+	background-size: auto;
+        background-position: -20rem -3rem;
+    }
+    .hero-full {
+	height: 60vh;
+    }
+    .hero-lead p {
+        font-size: 1.2rem;
+        margin-top: 0;
+    }
+    .hero-title {
+      font-size: 4.4rem;
+      line-height: 2rem;
+      margin-top: 2.5rem;
+    }
+}
+
+/* The screen size is 768px wide or more. Medium - md */
+@media (min-width: 768px) {
+    #hero {
+	background-size: contain;
+        background-position: 0 0;
+    }
+    .hero-title {
+      font-size: 4.1rem;
+      line-height: 0;
+      margin-top: 6.8rem;
+    }
+    .hero-lead p {
+        font-size: 1.2rem;
+    }
+    .hero-full {
+	height: auto;
+    }
+    .section-title p {
+	font-size: 2rem;
+    }
+    .navbar-brand {
+        font-size: 4rem !important;
+	line-height: 4rem;
+    }
+    .html {
+        font-size: 1.5rem;
+    }
+}
+
+/*@media (min-width: 800px) {
+    .hero-full {
+	height: 35vh;
+    }
+}*/
+
+/* The screen size is 992px wide or more. Large - lg */
+@media (min-width: 992px) {
+    #hero {
+	background-size: contain;
+        background-position: 0 -4rem;
+    }
+    .hero-title {
+      font-size: 5.5rem;
+    }
+    .hero-lead {
+        font-size: 1.2rem;
+    }
+    .quote {
+	font-size: 2.2rem;
+    }
+    .navbar-brand {
+        font-size: 42px !important;
+    }
+    .html {
+        font-size: 20px !important;
+    }
+    .navbar {
+        font-size: 1rem;
+    }
+    .themes-col p {
+        height: 45%;
+    }
+    .bio-col p {
+        height: 25%;
+    }
+}
+
+/* The screen size is 1200px wide or more. Extra large - xl */
+@media (min-width: 1200px) {
+    /* NoteBook screens (screen size is less than 800px) */
+    #hero {
+	background-size: cover;
+	background-position: 0 -10rem;
+    }
+    .hero-title {
+      font-size: 6rem;
+      line-height: 6rem;
+      margin-top: 4rem;
+    }
+    .hero-full {
+	height: 70vh;
+    }
+
+    /*** global ****/
+    .hero-lead {
+        font-size: 1.2rem;
+    }
+    .navbar-brand {
+        font-size: 4rem !important;
+    }
+    .html {
+        font-size: 1.6rem !important;
+    }
+    .navbar {
+        font-size: 1.3rem;
+    }
+    .hero-lead p {
+        font-size: 1.5rem;
+    }
+    .themes-col p {
+        height: 40%;
+    }
+    .bio-col p {
+        height: 20%;
+    }
+
+    /* The screen size is 800px height or more. */
+    @media (min-height: 800px) {
+        /* Desktop screens */
+	#hero {
+	    background-size: contain;
+	    background-position: 0 -4rem;
+	}
+	.hero-title {
+	  font-size: 7.5rem;
+	  margin-top: 1.2rem;
+	}
+	.hero-full {
+	    height: 60vh;
+	}
+    }
+}
+
+/* The screen size is 1400px wide or more. Extra extra large - xxl */
+@media (min-width: 1400px) {
+    #hero {
+	background-size: cover;
+        background-position: 0 -8rem;
+    }
+    .hero-full {
+	height: 80vh;
+    }
+    .hero-title {
+      font-size: 7.5rem;
+    }
+    .hero-lead p {
+        font-size: 1.5rem !important;
+        line-height: 1.6rem;
+    }
+}
+
+/**  End breakpoints **/

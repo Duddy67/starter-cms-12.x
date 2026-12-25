@@ -1,0 +1,889 @@
+body {
+    font-family: 'Work Sans', serif;
+    font-weight: 300;
+}
+
+p {
+    line-height: 1.3rem;
+}
+
+a {
+    text-decoration: none;
+}
+
+.hero-banner {
+    background-image: url('../../initea/images/hero-banner-1280-720.jpg');
+    background-repeat: no-repeat;
+    background-size: contain;
+    background-attachment: fixed;
+    width: 100%;
+    height: 0; /* Prevent the div to push down the elements above. */
+    padding-bottom: 56.25%; /* Aspect ratio of the image (height / width * 100%) */
+    position: relative;
+}
+
+/* Adds opacity to the background image. */
+.hero-banner::before {
+    content: '';
+    display: block;
+    padding-bottom: 56.25%; /* Same aspect ratio as above */
+    background-color: black;
+    opacity: 0.3;
+}
+
+.hero-content {
+    position: absolute;
+    padding-top: 0.5rem;
+    width: 100%;
+}
+
+.hero-content p {
+    font-size: 3.8rem;
+    line-height: 4.3rem;
+    font-family: 'Anton', serif;
+}
+
+.hero-title {
+    width: 100%;
+}
+
+#navbar-top {
+    font-size: 1.6rem;
+    font-weight: 300;
+}
+
+.dropdown-item {
+    font-family: 'Dosis';
+}
+
+.brand-color {
+    color: #29741d;
+}
+
+.logo {
+    float: left;
+     margin-right: 4px;
+}
+
+.brand {
+    font-family: 'Dosis';
+    font-size: 1.6rem;
+    font-weight: bold;
+    margin-bottom: -8px;
+}
+
+.green {
+    color: #28731c;
+}
+
+.light-green {
+    color: #9dcd5a;
+}
+
+.yellow {
+    color: #ffeb5b;
+}
+
+.light-orange {
+    color: #ffbd59;
+}
+
+.slogan {
+    font-family: 'Dosis';
+    color: #404040;
+    font-size: 1.6rem;
+}
+
+.date {
+    font-family: 'Dosis';
+    color: #404040;
+}
+
+.menu-item {
+  font-family: 'Dosis';
+  letter-spacing: 0.01rem;
+}
+
+.card:hover {
+  transform: scale(1.05);
+  box-shadow: 0.6rem 0.6rem 1rem rgba(0,0,0,0.3);
+}
+
+.card {
+  transition:0.5s;
+  /*cursor:pointer;*/
+}
+
+.section-title {
+  font-family: 'Dosis';
+  text-transform: uppercase;
+  font-size: 2.8rem;
+  margin-bottom: 0.8rem;
+  color: #37423b;
+}
+
+.section-title i {
+    margin-left: 1rem;
+}
+
+/*.section-title::after {
+    content: "";
+    width: 4.5rem;
+    height: 1.1rem;
+    display: inline-block;
+    background: #89be4f;
+    margin: 0.6rem 1.6rem;
+}*/
+
+.card-title {
+  font-family: 'Dosis';
+  text-transform: uppercase;
+  font-size: 1.6rem;
+  margin-bottom: 0.8rem;
+  color: #37423b;
+}
+
+.initea-page-title {
+  margin-bottom: 0.8rem;
+}
+
+.puzzle-background {
+    background-image: url('../../initea/images/puzzle-background.png');
+    background-size: 80%;
+    background-repeat: repeat-y;
+    background-position: 35% 0%;
+    width: 100%;
+}
+
+.page-banner {
+    background-repeat: no-repeat;
+    background-size: contain;
+    /*background-attachment: fixed;*/
+    background-attachment: initial;
+    width: 100%;
+    height: 0; /* Prevent the div to push down the elements above. */
+    padding-bottom: 23.43%; /* Aspect ratio of the image (height / width * 100%) */
+    position: relative;
+}
+
+/* Adds opacity to the background image. */
+.page-banner::before {
+    content: '';
+    display: block;
+    padding-bottom: 23.43%; /* Same aspect ratio as above */
+    background-color: black;
+    opacity: 0.1;
+}
+
+.page-banner div {
+    position: relative;
+}
+
+/* Banners 1280 x 300 */
+
+.banner-les-actus {
+    background-image: url('../../initea/images/banners/les-actus.jpg');
+}
+
+.banner-les-africactus {
+    background-image: url('../../initea/images/banners/les-africactus.jpg');
+}
+
+.banner-mission-et-approche {
+    background-image: url('../../initea/images/banners/mission-et-approche.jpg');
+}
+
+.banner-dans-notre-adn {
+    background-image: url('../../initea/images/banners/dans-notre-adn.jpg');
+}
+
+.banner-autres-ateliers-et-fresques {
+    background-image: url('../../initea/images/banners/autres-ateliers-et-fresques.jpg');
+}
+
+.banner-initiatives-de-transition-citoyennes {
+    background-image: url('../../initea/images/banners/initiatives-de-transition-citoyennes.jpg');
+}
+
+.banner-valorisation-des-savoirs-et-pratiques {
+    background-image: url('../../initea/images/banners/renforcement-des-capacites.jpg');
+}
+
+.banner-notre-equipe {
+    background-image: url('../../initea/images/banners/notre-equipe.jpg');
+}
+
+.banner-contact {
+    background-image: url('../../initea/images/banners/contact.jpg');
+}
+
+.banner-le-puzzle {
+    background-image: url('../../initea/images/banners/puzzle.jpg');
+}
+
+.banner-le-remima {
+    background-image: url('../../initea/images/banners/reseau-du-micro-maraichage.jpg');
+}
+
+.banner-initea-au-burkina-faso {
+    background-image: url('../../initea/images/banners/initea-au-burkina-faso.jpg');
+}
+
+.banner-initiatives-etudiantes {
+    background-image: url('../../initea/images/banners/initiatives-etudiantes.jpg');
+}
+
+.banner-rejoindre-laventure {
+    background-image: url('../../initea/images/banners/rejoindre-laventure.jpg');
+}
+
+.banner-au-fil-de-la-transition {
+    background-image: url('../../initea/images/banners/au-fil-de-la-transition.jpg');
+}
+
+.banner-title {
+    color: #29741d;
+    font-family: 'Dosis';
+    text-shadow: #9dcd5a 4px 6px;
+}
+
+.initea-layout h2 {
+    color: #29741d;
+}
+
+.initea-layout h2 i {
+    margin-left: 1rem;
+}
+
+.initea-layout h2 i {
+    margin-left: 1rem;
+}
+
+.initea-bullet-list,
+.initea-layout ol {
+    list-style: square;
+    /*background-color: #ffedc6;*/
+    border-radius: 5px;
+    padding-top: 5px;
+    padding-bottom: 5px;
+    border: 0.1rem solid #ced4da;
+}
+
+.team-member p {
+    font-size: 1.5rem;
+    line-height: 1.8rem;
+}
+
+.bigger-text p {
+    font-size: 1.2rem;
+    line-height: 1.8rem;
+}
+
+.single-header h2 {
+    margin-bottom: 3rem;
+    font-size: 2rem;
+    color: #747474;
+}
+
+.single-header i {
+    display: none;
+}
+
+.page-footer {
+  color: #4E545A;
+}
+
+.page-footer .container-fluid {
+  background-color: #f8f9fa;
+}
+
+.footer-content {
+  font-size: 0.8rem;
+  line-height: 0.9rem;
+  clear: both;
+  width: 50%;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.footer-copyright {
+  background-color: #e0e0e0;
+  font-size: 0.8rem;
+}
+
+.footer-posts, .footer-categories {
+  font-size: 0.8rem;
+  line-height: 1rem;
+}
+
+.social-networks a {
+    color: #6c757d;
+}
+
+#layout-footer {
+}
+
+.post-image {
+  /*float: left;*/
+  margin-right: 10px;
+}
+
+.text-block {
+  /*background-color: #f8f9fa;*/
+}
+
+.text-block p {
+  /*background-color: #f8f9fa;*/
+}
+
+.ajax-progress {
+  position: absolute;
+  top: 0;
+  width: 100%;
+  height: 100%;
+  opacity: 0.33;
+  background-color: #f6f6f6;
+}
+
+.progress-icon {
+  position: absolute;
+  top: 40%;
+  left: 40%;
+}
+
+.modal-dialog {
+   position:fixed;
+   top:auto;
+   right:auto;
+   left:auto;
+   bottom:0;
+   margin-left: 1rem;
+}
+
+/* Dropdown menus are shown when the parent menu link is hovered. */
+/*.dropdown:hover > .dropdown-menu {
+    display: block;
+    margin-top: 0;
+}
+
+.no-opening:hover {
+    cursor: default !important;
+}*/
+
+.autocomplete-list {
+    border: 0.1rem solid #ced4da;
+    display: none;
+    border-radius: 5px;
+}
+
+.autocomplete-list div {
+    color: #212529;
+    font-weight: 400;
+    padding: 5px;
+}
+
+.autocomplete-list div:hover {
+    background-color: #f8f9fa;
+    cursor: pointer;
+}
+
+.autocomplete-list .highlight {
+    color: #52baff;
+    font-weight: 500;
+}
+
+/* Note: See the zoom-in:hover class set in the media queries to define the zoom percentage. */
+.zoom-in {
+  padding: 0;
+  transition: transform .2s; /* Animation */
+  margin: 0 auto;
+}
+
+.zoom-in-caption {
+    font-size: 0.8rem;
+    font-weight: 400;
+    color: #888888;
+    line-height: 0.8rem;
+    text-align: center;
+}
+
+/* -- Bootstrap Breakpoints -- */
+
+/* The screen size is smaller than 360px wide. Small - xs */
+@media (min-width: 0px) {
+
+    p {
+        font-size: 1rem;
+    }
+
+    .hero-banner {
+        background-position-y: 5%;
+    }
+
+    .hero-content {
+        top: 4.5rem;
+    }
+
+    .hero-content p {
+        font-size: 1.3rem;
+        line-height: 1.5rem;
+    }
+
+    .brand-container {
+        width: 12rem;
+    }
+
+    .logo {
+        width: 30px;
+        height: 30px;
+    }
+
+    .page-banner {
+        margin-top: 3.5rem;
+    }
+
+    .footer-logo {
+        width: 35px;
+        height: 35px;
+    }
+
+    .footer-initea {
+        width: 70%;
+        margin-left: auto;
+        margin-right: auto;
+    }
+
+    .footer-initea span {
+        font-family: 'Dosis';
+        font-size: 0.9rem;
+        font-weight: 400;
+    }
+
+    .footer-slogan {
+        font-family: 'Dosis';
+        font-size: 0.8rem;
+        font-weight: 400;
+        margin-bottom: 1rem;
+        line-height: 0.1rem;
+    }
+
+    .brand {
+        font-size: 1.6rem;
+        width: 10rem;
+    }
+
+    .slogan {
+        display: none;
+    }
+
+    .home-top-content-margin {
+        margin-top: 0;
+    }
+
+    .top-content-margin {
+        margin-top: 1rem;
+    }
+
+    .section-title {
+        font-size: 1.6rem;
+    }
+
+    .menu-item {
+        font-size: 1.4rem;
+    }
+
+    .dropdown-item {
+        font-size: 1.2rem;
+    }
+
+    .section-title::after {
+        width: 2rem;
+        height: 0.5rem;
+        margin: 0.4rem 0.5rem;
+    }
+
+    .card-title {
+        font-size: 1.3rem;
+    }
+
+    .page-banner div {
+        top: -3rem;
+    }
+
+    .page-banner div h1 {
+        font-size: 1.3rem;
+    }
+
+    .banner-title {
+        margin-left: 1.5rem;
+    }
+
+    .initea-layout h3 {
+        font-size: 1.2rem;
+    }
+
+    .initea-layout h3 i {
+        margin-left: 0.5rem;
+    }
+
+    .zoom-in:hover {
+      transform: scale(1.5); /* (150% zoom - Note: if the zoom is too large, it will go outside of the viewport) */
+    }
+
+    .row>* {
+        margin-bottom: 0.6rem !important;
+    }
+}
+
+/* The screen size is 360px wide or more. Small - xs */
+@media (min-width: 360px) {
+
+    .hero-content p {
+        font-size: 1.6rem;
+        line-height: 1.6rem;
+    }
+
+    .section-title {
+        font-size: 1.8rem;
+    }
+
+    .footer-initea {
+        width: 60%;
+    }
+}
+
+/* The screen size is 412px wide or more. Intermediary */
+@media (min-width: 412px) {
+
+    .page-banner div {
+        top: -3.5rem;
+    }
+
+    .hero-content {
+        /*top: 3.5rem;*/
+    }
+}
+
+/* The screen size is 576px wide or more. Small - sm */
+@media (min-width: 576px) {
+
+    .hero-content {
+        top: 6.5rem;
+    }
+
+    .hero-content p {
+        font-size: 2.2rem;
+        line-height: 2.2rem;
+    }
+
+    .brand-container {
+        width: 15rem;
+    }
+
+    .slogan {
+        display: block;
+        font-size: 1rem;
+    }
+
+    .page-banner {
+        margin-top: 4.3rem;
+    }
+
+    .section-title {
+        font-size: 2rem;
+    }
+
+    .card-title {
+        font-size: 1.6rem;
+    }
+
+    .top-content-margin {
+        margin-top: 1.5rem;
+    }
+
+    .page-banner div {
+        top: -5rem;
+    }
+
+    .page-banner div h1 {
+        font-size: 1.8rem;
+    }
+
+    .banner-title {
+        margin-left: 3.5rem;
+    }
+
+    .initea-layout h3 {
+        font-size: 1.2rem;
+    }
+
+    .initea-layout h3 i {
+        margin-left: 0.5rem;
+    }
+
+    .footer-initea {
+        width: 40%;
+    }
+}
+
+@media (min-width: 576px) and (orientation: landscape) {
+    .hero-banner {
+        background-size: cover;
+    }
+}
+
+/* The screen size is 768px wide or more. Medium - md */
+@media (min-width: 768px) {
+
+    .logo {
+        width: 40px;
+        height: 40px;
+    }
+
+    .hero-content p {
+        font-size: 2.6rem;
+        line-height: 3rem;
+    }
+
+    .hero-title {
+        width: 95%;
+    }
+
+    .hero-button {
+        margin-top: 6.5rem;
+    }
+
+    .page-banner div {
+        top: -5.5rem;
+    }
+
+    .section-title {
+        font-size: 2.2rem;
+    }
+
+    .section-title::after {
+        width: 4.5rem;
+        height: 0.7rem;
+        margin: 0.6rem 1rem;
+    }
+
+    .card-title {
+        font-size: 1.7rem;
+    }
+
+    :root {
+        font-size: 1.1rem;
+    }
+}
+
+/* The screen size is 992px wide or more. Large - lg */
+@media (min-width: 992px) {
+
+    .nav-item {
+        margin-right: 0.2rem;
+    }
+
+    .dropdown-item {
+        font-size: 1.3rem;
+    }
+
+    .hero-content p {
+        font-size: 3.6rem;
+        line-height: 4rem;
+    }
+
+    .hero-title {
+        width: 100%;
+    }
+
+    .page-banner div {
+        top: -7.5rem;
+    }
+
+    .page-banner div h1 {
+        font-size: 2.5rem;
+    }
+
+    .menu-item {
+        font-size: 1.4rem;
+        letter-spacing: 0;
+    }
+
+    .top-content-margin {
+        margin-top: 0.5rem;
+    }
+
+    .dropdown-toggle::after {
+        content: none;
+    }
+
+    .hero-button {
+        margin-top: 11rem;
+    }
+
+    .row>* {
+        margin-bottom: 0 !important;
+    }
+
+    /* The screen size is 800px height or more. */
+    @media (min-height: 800px) {
+        /* Desktop screens */
+        .hero-full {
+            background-position: -19rem 0;
+        }
+    }
+}
+
+/* The screen size is 1200px wide or more. Extra large - xl */
+@media (min-width: 1200px) {
+    .hero-banner {
+        background-size: cover;
+    }
+
+    .hero-content {
+        top: 10rem;
+    }
+
+    .hero-content p {
+        font-size: 4.2rem;
+        line-height: 4.2rem;
+    }
+
+    .hero-title {
+        width: 95%;
+    }
+
+    .hero-btn {
+        margin-top: 17rem;
+    }
+
+    .brand-container {
+        width: 25rem;
+    }
+
+    .logo {
+        width: 60px;
+        height: 60px;
+    }
+
+    .brand {
+        font-size: 1.8rem;
+        width: 10rem;
+    }
+
+    .slogan {
+        font-size: 1.4rem;
+    }
+
+    .page-banner {
+        margin-top: 5rem;
+    }
+
+    .menu-item {
+        font-size: 1.6rem;
+    }
+
+    .page-banner div {
+        top: -9.5rem;
+    }
+
+    .page-banner div h1 {
+        font-size: 3rem;
+    }
+
+    .initea-layout h3 {
+        font-size: 1.4rem;
+    }
+
+    .initea-layout h3 i {
+        margin-left: 1rem;
+    }
+
+    .zoom-in:hover {
+      transform: scale(2); /* (200% zoom - Note: if the zoom is too large, it will go outside of the viewport) */
+    }
+}
+
+/* The screen size is 1400px wide or more. Extra extra large - xxl */
+@media (min-width: 1400px) {
+
+    .hero-content {
+        top: 6rem;
+    }
+
+    .hero-content p {
+        font-size: 4.8rem;
+        line-height: 4.8rem;
+    }
+
+    .nav-item {
+        margin-right: 0.5rem;
+    }
+
+    .menu-item {
+        font-size: 1.8rem;
+    }
+
+    .page-banner div {
+        top: -11rem;
+    }
+
+    .page-banner div h1 {
+        font-size: 3.5rem;
+    }
+
+    .initea-layout h3 {
+        font-size: 1.5rem;
+    }
+
+    .banner-title {
+        margin-left: 10rem;
+    }
+}
+
+/* The screen size is 1600px wide or more. */
+@media (min-width: 1600px) {
+
+    .hero-content {
+        top: 12rem;
+    }
+
+    .hero-content p {
+        font-size: 6.5rem;
+        line-height: 6.8rem;
+    }
+
+    .hero-btn {
+        margin-top: 18rem;
+    }
+
+    .menu-item {
+        font-size: 2rem;
+        letter-spacing: 0.01rem;
+    }
+}
+
+/* The screen size is 1600px wide or more. */
+@media (min-width: 1900px) {
+
+    .hero-btn {
+        margin-top: 23rem;
+    }
+
+    .dropdown-item {
+        font-size: 1.6rem;
+    }
+
+    .page-banner div {
+        top: -15rem;
+    }
+
+    .page-banner div h1 {
+        font-size: 5rem;
+    }
+
+    .zoom-in:hover {
+      transform: scale(2.5); /* (250% zoom - Note: if the zoom is too large, it will go outside of the viewport) */
+    }
+}
+/**  End breakpoints **/

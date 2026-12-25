@@ -1,0 +1,361 @@
+body {
+    font-family: 'Work Sans', serif;
+    font-weight: 300;
+}
+
+p {
+    font-size: 1.1rem;
+    line-height: 1.3rem;
+}
+
+a {
+    text-decoration: none;
+}
+
+h2, h3, h4 {
+    color: #37423b;
+}
+
+#hero {
+    background-image: url('../../laura/images/hero.jpg');
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    padding-top: 0;
+    padding-bottom: 0;
+}
+
+.hero-full {
+    /*background-position: 0 -150px;*/
+}
+
+.top-content-margin {
+    margin-top: 5.5rem;
+}
+
+.hero-title {
+    text-transform: uppercase;
+    font-size: 3.5rem;
+    font-weight: 200;
+    margin-top: 150px;
+}
+
+
+.spot-light {
+    background-image: url('../../laura/images/spot-light-opacity.png');
+    background-repeat: no-repeat;
+    background-size: cover;
+    float: right;
+}
+
+.spot-light p {
+    text-align: center;
+    font-size: 2.1rem;
+    color: #aadaff;
+    line-height: 1.8rem;
+    margin-left: 2rem;
+    margin-right: 2rem;
+}
+
+.navbar {
+    padding-top: 0 !important;
+    padding-bottom: 0 !important;
+}
+
+.navbar-collapse {
+    flex-grow: 1 !important;
+}
+
+#navbar-top {
+    font-size: 1.2rem !important;
+    font-weight: 300;
+    margin-left: auto !important;
+}
+
+.bg-dark {
+    background-color: #060606 !important;
+}
+
+.card-bg {
+    background-color: #3b454e !important;
+}
+
+.navbar-brand {
+    padding-top: 0 !important;
+    padding-bottom: 0 !important;
+    font-family: 'The Nautigal', serif !important;
+    line-height: 5.5rem;
+}
+
+.brand-color {
+    color: #aadaff;
+}
+
+.navbar-subtitle {
+    display: inline;
+    margin-top: 1.5rem;
+}
+
+.navbar-subtitle h2 {
+    font-size: 1.3rem !important;
+    font-weight: 300 !important;
+    color: #aaaaaa;
+    text-transform: uppercase;
+    margin-bottom: 0 !important;
+}
+
+.section {
+    padding-bottom: 2.5rem;
+}
+
+.section h2::after {
+    content: "";
+    width: 8.5rem;
+    height: 1px;
+    display: inline-block;
+    background: #37423b;
+    margin: 0.6rem 0.6rem;
+}
+
+.section p {
+    margin: 0;
+    margin: 0;
+    font-size: 1.8rem !important;
+    color: #37423b;
+}
+
+.section-title {
+    font-weight: 300;
+    padding: 0;
+    line-height: 1px;
+    margin: 0 0 5px 0;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    color: #aaaaaa;
+}
+
+.services-icon {
+    color: #aadaff;
+    font-size: 1.5rem;
+}
+
+.strategie-checkmark::before {
+    font-family: "bootstrap-icons";
+    color: #aaaaaa;
+    content: "\f270";
+    margin-right: 1rem;
+}
+
+.card-header {
+    background-color: #fff !important;
+    border-bottom: none !important;
+}
+
+.carousel-indicators {
+    position: static !important;
+}
+
+.card {
+  transition:0.5s;
+  cursor:pointer;
+}
+
+.card:hover {
+  transform: scale(1.05);
+  box-shadow: 0.6rem 0.6rem 1rem rgba(0,0,0,0.3);
+}
+
+.testimonials {
+    background-image: url('../../laura/images/testimonials-bg.jpg');
+    background-position: center center;
+    background-size: cover;
+    position: relative;
+    height: 50vh;
+}
+
+.testimonials-content {
+    height: 6.25rem;
+}
+
+.footer-copyright {
+    background-color: #1a1c1e !important;
+}
+
+#footer {
+    background-color: #aaa;
+}
+
+.contact-phone, .contact-email, .contact-address {
+    font-size: 1rem !important;
+    margin-bottom: 2px !important;
+}
+
+.contact-phone::before {
+    font-family: "bootstrap-icons";
+    content: "\f5c1";
+    margin-right: 0.65rem;
+}
+
+.contact-email::before {
+    font-family: "bootstrap-icons";
+    content: "\f32f";
+    margin-right: 0.65rem;
+}
+
+.contact-address::before {
+    font-family: "bootstrap-icons";
+    content: "\f423";
+    margin-right: 0.65rem;
+}
+
+/* Dropdown menus are shown when the parent menu link is hovered. */
+.dropdown:hover > .dropdown-menu {
+    display: block;
+    margin-top: 0;
+}
+
+.autocomplete-list {
+    border: 0.1rem solid #ced4da;
+    display: none;
+    border-radius: 5px;
+}
+
+.autocomplete-list div {
+    color: #212529;
+    font-weight: 400;
+    padding: 5px;
+}
+
+.autocomplete-list div:hover {
+    background-color: #f8f9fa;
+    cursor: pointer;
+}
+
+.autocomplete-list .highlight {
+    color: #52baff;
+    font-weight: 500;
+}
+
+
+/* -- Bootstrap Breakpoints -- */
+
+@media (min-width: 0px) {
+    .hero-full {
+        background-position: -10rem -2.5rem;
+        background-size: 56.2rem;
+        height: auto;
+    }
+    .spot-light {
+        width: 20rem;
+        height: 20rem;
+        margin-top: 10rem !important;
+        margin-right: 2rem;
+    }
+    .hero-title {
+        font-size: 1.5rem;
+        margin-top: 5rem;
+    }
+    .spot-light p {
+        font-size: 1.1rem;
+    }
+    .navbar-brand {
+        font-size: 3.6rem !important;
+    }
+    .navbar-subtitle {
+        display: none;
+    }
+
+    :root {
+        font-size: 14px;
+    }
+
+    .row>* {
+        margin-bottom: 2rem !important;
+    }
+}
+
+/* The screen size is 576px wide or more. Small - sm */
+@media (min-width: 576px) {
+    .hero-full {
+        background-position: -150px -50px;
+        background-size: 1200px;
+    }
+    .spot-light {
+        width: 24rem;
+        height: 24rem;
+        margin-top: 13rem !important;
+    }
+    .hero-title {
+        font-size: 2rem;
+        margin-top: 9rem;
+    }
+    .navbar-brand {
+        font-size: 4.6rem !important;
+    }
+    .navbar-subtitle {
+        display: inline;
+    }
+    :root {
+        font-size: 16px;
+    }
+}
+
+/* The screen size is 768px wide or more. Medium - md */
+@media (min-width: 768px) {
+    .spot-light {
+        width: 27rem;
+        height: 27rem;
+        margin-top: 12rem !important;
+        margin-right: 8rem;
+    }
+    .hero-title {
+        font-size: 2.3rem;
+        margin-top: 11rem;
+    }
+}
+
+/* The screen size is 992px wide or more. Large - lg */
+@media (min-width: 992px) {
+    .hero-full {
+        background-position: -150px -50px;
+        background-size: 1400px;
+    }
+    .spot-light {
+        width: 27rem;
+        height: 27rem;
+        margin-top: 16rem !important;
+        margin-right: 14rem;
+    }
+    .hero-title {
+        font-size: 2.5rem;
+        margin-top: 11rem;
+    }
+    .row>* {
+        margin-bottom: 0 !important;
+    }
+}
+
+/* The screen size is 1200px wide or more. Extra large - xl */
+@media (min-width: 1200px) {
+    .hero-full {
+        background-position: 0 -50px;
+        background-size: cover;
+    }
+    .spot-light {
+        width: 32rem;
+        height: 32rem;
+        margin-top: 23rem !important;
+    }
+    .hero-title {
+        font-size: 2.9rem;
+        margin-top: 14rem;
+    }
+}
+
+/* The screen size is 1400px wide or more. Extra extra large - xxl */
+@media (min-width: 1400px) {
+    .spot-light {
+        margin-right: 26rem !important;
+    }
+}
+
+/**  End breakpoints **/

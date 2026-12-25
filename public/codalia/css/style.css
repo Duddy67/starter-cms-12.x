@@ -1,0 +1,543 @@
+body {
+    font-family: 'Work Sans', serif;
+    font-weight: 300;
+}
+
+p {
+    font-size: 1.1rem;
+    line-height: 1.3rem;
+}
+
+a {
+    text-decoration: none;
+}
+
+h2, h3, h4 {
+    color: #37423b;
+}
+
+.hero-banner {
+    background-image: url('../../codalia/images/hero-banner-1280-720.jpg');
+    background-repeat: no-repeat;
+    background-size: contain;
+    background-attachment: fixed;
+    width: 100%;
+    height: 0; /* Prevent the div to push down the elements above. */
+    padding-bottom: 56.25%; /* Aspect ratio of the image (height / width * 100%) */
+    position: relative;
+}
+
+/* Adds opacity to the background image. */
+.hero-banner::before {
+    content: '';
+    display: block;
+    padding-bottom: 56.25%; /* Same aspect ratio as above */
+    background-color: black;
+    opacity: 0.3;
+}
+
+
+.hero-content {
+    margin-bottom: 38rem;
+    position: absolute;
+    bottom: 0;
+    padding-top: 0.5rem;
+}
+
+.hero-content p {
+    font-size: 2.2rem;
+    color: #aadaff;
+    line-height: 1.8rem;
+}
+
+.top-content-margin {
+    margin-top: 4rem;
+}
+
+.hero-title {
+    text-transform: uppercase;
+    font-size: 3rem;
+    font-weight: 300;
+}
+
+.navbar {
+    padding-top: 0 !important;
+    padding-bottom: 0 !important;
+}
+
+.navbar-top {
+    font-size: 2rem !important;
+    font-weight: 300;
+    margin-bottom: 0 !important;
+}
+
+.navbar-top a {
+    color: white !important;
+}
+
+.navbar-top a:hover {
+    color: #aadaff !important;
+}
+
+/* Changes the Bootstrap toggler color. */
+.navbar-toggler {
+    border-color: white !important;
+    border-width: 1px;
+    margin-right: .5rem;
+}
+
+.navbar-toggler:focus {
+    box-shadow: none;
+}
+
+.navbar-toggler-icon {
+    background-image: url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 30 30'%3e%3cpath stroke='white' stroke-linecap='round' stroke-miterlimit='10' stroke-width='4' d='M4 7h22M4 15h22M4 23h22'/%3e%3c/svg%3e") !important;
+}
+
+.bg-dark {
+    background-color: #1a1c1e !important;
+}
+
+.title-color {
+    color: #37423b;
+}
+
+.card-bg {
+    background-color: #3b454e !important;
+}
+
+.navbar-brand {
+    font-size: 2.6rem !important;
+    margin-left: 3px;
+}
+
+.navbar-brand a {
+    color: white !important;
+}
+
+.brand-color {
+    color: #aadaff;
+}
+
+.navbar-subtitle {
+    position: absolute;
+    top: 1.8rem;
+    left: 16rem;
+}
+
+.navbar-subtitle h1,h2 {
+    font-size: 1.4rem !important;
+    font-weight: 300 !important;
+    color: #aaaaaa;
+    text-transform: uppercase;
+    margin-bottom: 0 !important;
+}
+
+.section {
+    padding-bottom: 2.5rem;
+}
+
+.section h2::before, h2::after {
+    content: "";
+    height: 1px;
+    display: inline-block;
+    background: #37423b;
+    margin: 0.6rem 0.6rem;
+}
+
+.section h2::before {
+    width: 1.5rem;
+}
+
+.section h2::after {
+    width: 8.5rem;
+}
+
+.section p {
+    margin: 0;
+    margin: 0;
+    font-size: 2.1rem !important;
+    color: #37423b;
+}
+
+.section-title, .blog-title {
+    font-weight: 300;
+    padding: 0;
+    line-height: 1px;
+    margin: 0 0 5px 0;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    color: #aaaaaa;
+}
+
+.services-icon {
+    color: #aadaff;
+    font-size: 1.5rem;
+}
+
+.card-header {
+    background-color: #fff !important;
+    border-bottom: none !important;
+}
+
+.card {
+  transition:0.5s;
+  /*cursor:pointer;*/
+}
+
+.update-date {
+    display: block;
+    padding-top: 1.1rem;
+    font-size: 1.1rem;
+}
+
+.card:hover {
+  transform: scale(1.05);
+  box-shadow: 0.6rem 0.6rem 1rem rgba(0,0,0,0.3);
+}
+
+.footer-copyright {
+    background-color: #1a1c1e !important;
+}
+
+#footer {
+    background-color: #aaa;
+}
+
+#blog {
+    margin-bottom: 5rem;
+}
+
+.blog-presentation {
+    margin-bottom: 5rem;
+}
+
+.blog-presentation p {
+    font-size: 1.3rem !important;
+    line-height: 1.5rem !important;
+}
+
+.blog-presentation h2 {
+    margin-bottom: 1.4rem !important;
+    color: #7e7e7e !important;
+    font-size: 2rem !important;
+}
+
+.title-color {
+    color: #aaa;
+}
+
+.contact-phone, .contact-email, .contact-address {
+    font-size: 1rem !important;
+    margin-bottom: 2px !important;
+}
+
+.contact-phone::before {
+    font-family: "bootstrap-icons";
+    content: "\f5c1";
+    margin-right: 0.65rem;
+}
+
+.contact-email::before {
+    font-family: "bootstrap-icons";
+    content: "\f32f";
+    margin-right: 0.65rem;
+}
+
+.contact-address::before {
+    font-family: "bootstrap-icons";
+    content: "\f423";
+    margin-right: 0.65rem;
+}
+
+.modal-dialog {
+   position:fixed;
+   top:auto;
+   right:auto;
+   left:auto;
+   bottom:0;
+   margin-left: 1rem;
+}
+
+/* Dropdown menus are shown when the parent menu link is hovered. */
+.dropdown:hover > .dropdown-menu {
+    display: block;
+    margin-top: 0;
+}
+
+.autocomplete-list {
+    border: 0.1rem solid #ced4da;
+    display: none;
+    border-radius: 5px;
+}
+
+.autocomplete-list div {
+    color: #212529;
+    font-weight: 400;
+    padding: 5px;
+}
+
+.autocomplete-list div:hover {
+    background-color: #f8f9fa;
+    cursor: pointer;
+}
+
+.autocomplete-list .highlight {
+    color: #52baff;
+    font-weight: 500;
+}
+
+/* -- Bootstrap Breakpoints -- */
+
+/* The screen size is 0px wide or more. Small - xxs */
+@media (min-width: 0px) {
+    .navbar-subtitle {
+        display: none;
+    }
+
+    .hero-banner::before {
+        opacity: 0.1;
+    }
+
+    .hero-title {
+        font-size: 1.2rem;
+    }
+
+    .hero-content {
+        margin-bottom: 1rem;
+        margin-left: 1rem;
+        padding-top: 0.5rem;
+    }
+
+    .hero-content p {
+        font-size: 1rem;
+        line-height: .3rem;
+    }
+
+    .navbar {
+        padding-top: .2rem !important;
+        padding-bottom: .2rem !important;
+    }
+
+    .navbar-brand {
+        font-size: 1.7rem !important;
+    }
+
+    .navbar-top {
+        font-size: 1.5rem !important;
+        margin-left: .5rem;
+    }
+
+    .section-title {
+	font-size: 1.3rem !important;
+    }
+
+    .section {
+        padding-bottom: 0;
+        margin-top: 1rem;
+    }
+
+    .blog-title {
+	font-size: 1.1rem !important;
+    }
+
+    .post-title {
+	line-height: 1.5rem;
+    }
+
+    .service-card h2 {
+        font-size: 1.4rem !important;
+    }
+
+    /* Adjust the lines before and after section titles. */
+    .section h2::before {
+        width: 1rem;
+    }
+
+    .section h2::after {
+	width: 3rem;
+    }
+
+    .blog-presentation {
+        margin-bottom: 0;
+        margin-top: 7rem;
+    }
+
+    .blog-presentation p {
+        font-size: 1.1rem !important;
+    }
+
+    /* Add horizontal space between cards. */
+    .row>* {
+        margin-bottom: 2rem !important;
+    }
+
+    :root {
+        font-size: .8rem;
+    }
+}
+
+/* The screen size is 576px wide or more. Small - sm */
+@media (min-width: 576px) {
+    .navbar-brand {
+        font-size: 2rem !important;
+    }
+
+    .section-title {
+	font-size: 1.8rem !important;
+    }
+
+    .blog-title {
+	font-size: 1.8rem !important;
+    }
+
+    .post-title {
+	line-height: 1.8rem;
+    }
+
+    .section h2::after {
+	width: 3rem;
+    }
+
+    :root {
+        font-size: 1rem;
+    }
+}
+
+@media (min-width: 576px) and (orientation: landscape) {
+    .hero-banner {
+        background-size: cover;
+    }
+}
+
+/* The screen size is 768px wide or more. Medium - md */
+@media (min-width: 768px) {
+    .hero-title {
+        font-size: 1.8rem;
+    }
+
+    .hero-content {
+        margin-bottom: 1.8rem;
+        margin-left: 1rem;
+        padding-top: 0.5rem;
+    }
+
+    .hero-content p {
+        font-size: 1.2rem;
+    }
+
+    .navbar-brand {
+        font-size: 2.6rem !important;
+    }
+
+}
+
+/* The screen size is 992px wide or more. Large - lg */
+@media (min-width: 992px) {
+
+    .hero-title {
+        font-size: 3.2rem;
+    }
+
+    .hero-content {
+        margin-bottom: 3rem;
+        margin-left: 2rem;
+        padding-top: 0.5rem;
+    }
+
+    .hero-content p {
+        font-size: 2rem;
+        line-height: .3rem;
+    }
+
+    .hero-banner::before {
+        opacity: 0.3;
+    }
+
+    .row>* {
+        margin-bottom: 0 !important;
+    }
+
+    .service-card {
+        height: 12rem;
+    }
+
+    .real-card {
+        height: 18rem;
+    }
+
+    .section {
+        padding-bottom: 2.5rem;
+        margin-top: 2.5rem;
+    }
+}
+
+/* The screen size is 1200px wide or more. Extra large - xl */
+@media (min-width: 1200px) {
+    :root {
+        font-size: 1.1rem;
+    }
+
+    .hero-banner {
+        background-size: cover;
+    }
+
+    .hero-title {
+        font-size: 3.2rem;
+    }
+
+    .hero-content {
+        margin-bottom: 5rem;
+        bottom: 0;
+        padding-top: 0.5rem;
+    }
+
+    .hero-content p {
+        font-size: 2.0rem;
+        line-height: 1.8rem;
+    }
+
+    .service-card {
+        height: 11rem;
+    }
+
+    .real-card {
+        height: 16rem;
+    }
+}
+
+/* The screen size is 1400px wide or more. Extra extra large - xxl */
+@media (min-width: 1400px) {
+
+    .navbar-subtitle {
+        display: inline;
+    }
+
+    .navbar-top {
+        font-size: 2rem !important;
+        margin-left: .5rem;
+    }
+
+    .hero-content {
+        margin-bottom: 15rem;
+        bottom: 0;
+        padding-top: 0.5rem;
+    }
+
+    .hero-content p {
+        font-size: 2.8rem;
+        color: #aadaff;
+        line-height: 1.8rem;
+    }
+
+    .service-card {
+        height: 8rem;
+    }
+
+    .real-card {
+        height: 14rem;
+    }
+}
+
+/**  End breakpoints **/
+
